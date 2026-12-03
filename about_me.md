@@ -110,6 +110,8 @@ Our research are supported by the following research grants:
 ## Professional Services / Activities
 <!-- - Associate Editor, [Climate Dynamics](https://link.springer.com/journal/382) -->
 
+- Associate Editor, [Climate Dynamics](https://link.springer.com/journal/382)
+
 - Peer-review for journals including *Nature*, *Bulletin of the American Meteorological Society*, *Climate Dynamics*, *Journal of geophysical research - Atmospheres*, *Environmental Research Letters*, *Environmental Research Communications*, *Atmospheric Research*, *International journal of climatology*, *Natural Hazards*, etc.
 
 - Associate Member, [Institute of Physics](https://www.iop.org/)
